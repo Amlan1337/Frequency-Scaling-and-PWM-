@@ -10,29 +10,29 @@ z2
 cModel Technology
 Z0 d/home/amlan/lq_2633_task1a/t1a_fs_pwm/simulation/modelsim
 vfrequency_scaling
-Z1 !s110 1791725477
+Z1 !s110 1798337243
 !i10b 1
 !s100 SH<WoDUo1[0:EK2YeUDfT1
 Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
 I:K]He]B?zfmVk[P7>Mhd61
 Z3 VDg1SIo80bB@j0V0VzS_@n1
 R0
-w1789753486
+Z4 w1798335034
 8/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/frequency_scaling.v
 F/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/frequency_scaling.v
 !i122 2
 L0 20 50
-Z4 OV;L;2020.1;71
+Z5 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z5 !s108 1791725477.000000
+Z6 !s108 1798337243.000000
 !s107 /home/amlan/lq_2633_task1a/t1a_fs_pwm/code/frequency_scaling.v|
 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code|/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/frequency_scaling.v|
 !i113 1
-Z6 o-vlog01compat -work work
-Z7 !s92 -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code
-Z8 tCvgOpt 0
+Z7 o-vlog01compat -work work
+Z8 !s92 -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code
+Z9 tCvgOpt 0
 vpwm_generator
 R1
 !i10b 1
@@ -41,22 +41,22 @@ R2
 IThCY1JXcGJJ9_JSHVN;e>0
 R3
 R0
-w1791719700
+R4
 8/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/pwm_generator.v
 F/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/pwm_generator.v
 !i122 1
 L0 19 93
-R4
+R5
 r1
 !s85 0
 31
-R5
+R6
 !s107 /home/amlan/lq_2633_task1a/t1a_fs_pwm/code/pwm_generator.v|
 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code|/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/pwm_generator.v|
 !i113 1
-R6
 R7
 R8
+R9
 vt1a_fs_pwm_bdf
 R1
 !i10b 1
@@ -65,22 +65,22 @@ R2
 IEM6dV393Pj>ABi5KomAi33
 R3
 R0
-w1789753416
+R4
 8/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
 F/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
 !i122 0
 L0 20 39
-R4
+R5
 r1
 !s85 0
 31
-R5
+R6
 !s107 /home/amlan/lq_2633_task1a/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code|/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
 !i113 1
-R6
 R7
 R8
+R9
 vtb
 R1
 !i10b 1
@@ -89,19 +89,19 @@ R2
 I2_@OYYT@jJ5X<<Gh_anE72
 R3
 R0
-w1789752881
+R4
 8/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test/tb.v
 F/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test/tb.v
 !i122 3
 L0 4 121
-R4
+R5
 r1
 !s85 0
 31
-R5
+R6
 !s107 /home/amlan/lq_2633_task1a/t1a_fs_pwm/.test/tb.v|
 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test|/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test/tb.v|
 !i113 1
-R6
+R7
 !s92 -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test
-R8
+R9

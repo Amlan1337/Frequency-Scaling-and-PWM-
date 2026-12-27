@@ -11,49 +11,49 @@
 # 
 # vlog -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code {/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 19:01:17 on Oct 11,2026
+# Start time: 07:37:23 on Dec 27,2026
 # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code" /home/amlan/lq_2633_task1a/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v 
 # -- Compiling module t1a_fs_pwm_bdf
 # 
 # Top level modules:
 # 	t1a_fs_pwm_bdf
-# End time: 19:01:17 on Oct 11,2026, Elapsed time: 0:00:00
+# End time: 07:37:23 on Dec 27,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code {/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/pwm_generator.v}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 19:01:17 on Oct 11,2026
+# Start time: 07:37:23 on Dec 27,2026
 # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code" /home/amlan/lq_2633_task1a/t1a_fs_pwm/code/pwm_generator.v 
 # -- Compiling module pwm_generator
 # 
 # Top level modules:
 # 	pwm_generator
-# End time: 19:01:17 on Oct 11,2026, Elapsed time: 0:00:00
+# End time: 07:37:23 on Dec 27,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code {/home/amlan/lq_2633_task1a/t1a_fs_pwm/code/frequency_scaling.v}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 19:01:17 on Oct 11,2026
+# Start time: 07:37:23 on Dec 27,2026
 # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/code" /home/amlan/lq_2633_task1a/t1a_fs_pwm/code/frequency_scaling.v 
 # -- Compiling module frequency_scaling
 # 
 # Top level modules:
 # 	frequency_scaling
-# End time: 19:01:17 on Oct 11,2026, Elapsed time: 0:00:00
+# End time: 07:37:23 on Dec 27,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vlog -vlog01compat -work work +incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test {/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test/tb.v}
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 19:01:17 on Oct 11,2026
+# Start time: 07:37:23 on Dec 27,2026
 # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/amlan/lq_2633_task1a/t1a_fs_pwm/.test" /home/amlan/lq_2633_task1a/t1a_fs_pwm/.test/tb.v 
 # -- Compiling module tb
 # 
 # Top level modules:
 # 	tb
-# End time: 19:01:17 on Oct 11,2026, Elapsed time: 0:00:00
+# End time: 07:37:23 on Dec 27,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs="+acc"  tb
 # vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneive_ver -L rtl_work -L work -voptargs=""+acc"" tb 
-# Start time: 19:01:17 on Oct 11,2026
+# Start time: 07:37:23 on Dec 27,2026
 # Loading work.tb
 # Loading work.t1a_fs_pwm_bdf
 # Loading work.pwm_generator
@@ -66,6 +66,3 @@
 # .main_pane.objects.interior.cs.body.tree
 # run 23 ms
 # No errors encountered, congratulations!
-# ** Fatal: Unable to read lock file necessary for use of uncounted nodelocked license. Exiting.
-# End time: 19:06:17 on Oct 11,2026, Elapsed time: 0:05:00
-# Errors: 0, Warnings: 0
