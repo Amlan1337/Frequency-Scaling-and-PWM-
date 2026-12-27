@@ -1,5 +1,6 @@
 # Frequency-Scaling-and-PWM-
 Frequency Scaling implementation and PWM generation using Verilog HDL. Verified by test benches provided by e Yantra 2026-2027 logic quest theme (Task 1A).
+A Verilog design for an Intel Cyclone IV E FPGA (EP4CE22F17C6). It passes its testbench in Icarus Verilog simulation.
 
 # Theory and Concepts:
 In any digital electronic system, clock is the fundamental signal to run the sequential circuits inside it, but different components may require clock of different frequencies based on their role, design, speed and applications. To facilitate this requirement, the concept of frequency scaling is often used. The process of altering the frequency of input clock or signal to obtain the clock or signal of desired frequency is called frequency scaling. Because it is always better and cost effective to use one clock source and alter it's frequency according to the components present instead of using separate clock generators for each component present in the system requiring a clock.
