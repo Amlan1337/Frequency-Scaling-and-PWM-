@@ -1,0 +1,87 @@
+|t1a_fs_pwm_bdf
+clk_50MHz => clk_50MHz.IN1
+reset_n => reset_n.IN2
+pulse_width[0] => pulse_width[0].IN1
+pulse_width[1] => pulse_width[1].IN1
+pulse_width[2] => pulse_width[2].IN1
+pulse_width[3] => pulse_width[3].IN1
+pulse_width[4] => pulse_width[4].IN1
+pwm_signal << pwm_generator:b2v_inst.pwm_signal
+clk_500Hz << pwm_generator:b2v_inst.clk_500Hz
+clk_5MHz << SYNTHESIZED_WIRE_0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|t1a_fs_pwm_bdf|pwm_generator:b2v_inst
+clk_5MHz => count2[0].CLK
+clk_5MHz => count2[1].CLK
+clk_5MHz => count2[2].CLK
+clk_5MHz => count2[3].CLK
+clk_5MHz => count2[4].CLK
+clk_5MHz => count2[5].CLK
+clk_5MHz => count2[6].CLK
+clk_5MHz => count2[7].CLK
+clk_5MHz => count1[0].CLK
+clk_5MHz => count1[1].CLK
+clk_5MHz => count1[2].CLK
+clk_5MHz => count1[3].CLK
+clk_5MHz => count1[4].CLK
+clk_5MHz => count1[5].CLK
+clk_5MHz => count1[6].CLK
+clk_5MHz => count1[7].CLK
+clk_5MHz => count1[8].CLK
+clk_5MHz => count1[9].CLK
+clk_5MHz => count1[10].CLK
+clk_5MHz => count1[11].CLK
+clk_5MHz => count1[12].CLK
+clk_5MHz => clk_500Hz~reg0.CLK
+clk_5MHz => clk_10KHz.CLK
+reset_n => count2[0].PRESET
+reset_n => count2[1].ACLR
+reset_n => count2[2].ACLR
+reset_n => count2[3].PRESET
+reset_n => count2[4].PRESET
+reset_n => count2[5].PRESET
+reset_n => count2[6].PRESET
+reset_n => count2[7].PRESET
+reset_n => count1[0].PRESET
+reset_n => count1[1].PRESET
+reset_n => count1[2].PRESET
+reset_n => count1[3].ACLR
+reset_n => count1[4].ACLR
+reset_n => count1[5].ACLR
+reset_n => count1[6].ACLR
+reset_n => count1[7].PRESET
+reset_n => count1[8].PRESET
+reset_n => count1[9].PRESET
+reset_n => count1[10].ACLR
+reset_n => count1[11].ACLR
+reset_n => count1[12].PRESET
+reset_n => clk_500Hz~reg0.ACLR
+reset_n => clk_10KHz.ACLR
+reset_n => countcomp[0].ACLR
+reset_n => countcomp[1].ACLR
+reset_n => countcomp[2].ACLR
+reset_n => countcomp[3].ACLR
+reset_n => countcomp[4].ACLR
+reset_n => pwm_signal~reg0.ACLR
+pulse_width[0] => LessThan0.IN5
+pulse_width[1] => LessThan0.IN4
+pulse_width[2] => LessThan0.IN3
+pulse_width[3] => LessThan0.IN2
+pulse_width[4] => LessThan0.IN1
+clk_500Hz <= clk_500Hz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pwm_signal <= pwm_signal~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|t1a_fs_pwm_bdf|frequency_scaling:b2v_inst4
+clk_50MHz => count[0].CLK
+clk_50MHz => count[1].CLK
+clk_50MHz => count[2].CLK
+clk_50MHz => clk_5MHz~reg0.CLK
+reset_n => count[0].ACLR
+reset_n => count[1].ACLR
+reset_n => count[2].PRESET
+reset_n => clk_5MHz~reg0.ACLR
+clk_5MHz <= clk_5MHz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
